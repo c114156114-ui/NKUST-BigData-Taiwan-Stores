@@ -28,6 +28,9 @@ def run_pipeline():
     visualizer.plot_district_stores_bar(df_merged)
     visualizer.plot_population_correlation(df_merged)
     visualizer.plot_interactive_bubble(df_merged)
+    visualizer.plot_brand_comparison(df_merged)
+    visualizer.plot_store_supply(df_merged)
+    visualizer.plot_interactive_brand(df_merged)
 
     print("\n" + "=" * 55)
     print("   所有流程執行完畢！請至 data/ 與 outputs/ 檢視成果。")
